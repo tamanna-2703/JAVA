@@ -7,12 +7,12 @@ public class Pattern{
     System.out.println("*");
     System.out.println("*");
     System.out.print("* ");
-       System.out.print("* ");
-          System.out.print("* ");
-             System.out.print("* ");
-                System.out.print("* ");
-                   System.out.print("* ");
-                      System.out.print("* ");
+    System.out.print("* ");
+    System.out.print("* ");
+    System.out.print("* ");
+    System.out.print("* ");
+    System.out.print("* ");
+    System.out.print("* ");
     
 
   }
