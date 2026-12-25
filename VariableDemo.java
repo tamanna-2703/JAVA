@@ -1,4 +1,4 @@
-public class VariableDemo{
+class VariableDemo{
   public static void main(String[] args){
    int id= 1001;// explicit way
    long timeInMs= 123234345;
